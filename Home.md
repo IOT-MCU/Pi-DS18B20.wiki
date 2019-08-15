@@ -74,6 +74,6 @@ and then paste the code above, before saving the file with CTRL-x and Y.<br>
 ![](https://github.com/IOT-MCU/Pi-DS18B20/blob/master/picture/Pi%20DS18B20%20v1.0_7.png)<br>
 
 # Test
-`sudo python thermometer.py`
+`sudo python thermometer.py`<br>
 If all is well, you will see a series of readings like this:<br>
 ![](https://github.com/IOT-MCU/Pi-DS18B20/blob/master/picture/Pi%20DS18B20%20v1.0_2.png)
